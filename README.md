@@ -31,9 +31,3 @@ The Go2 and thermal inspection exhibits use selected authentic resources. The Go
 HustleMuscle uses selected authentic equipment and workout screenshots. RAG, spatial modelling and text-classification media are still needed. The homepage uses compact text-led presentations; case studies identify missing evidence and technical details. No evidence is fabricated.
 
 Existing contact information is retained for local review. Confirm public email, LinkedIn, research disclosure permissions and any CV before deployment. Pages currently carry `noindex, nofollow`; revisit this after content and visual review. No deployment is configured by this change.
-
-## Verification
-
-The Phase 09 taste assessment is recorded in `docs/PHASE-09-TASTE-ASSESSMENT.md`, with targeted decisions in section 22 of `docs/DESIGN-DECISIONS.md`. It includes rendered evidence, checks completed and their limits. This static repository has no package installation, build, lint or type-check scripts. JavaScript syntax is checked with `node --check src/script.js`.
-
-Phase 09 is complete locally. Empty project-media placeholders were removed while explicit missing-evidence notices remain. Phase 10 and deployment have not begun.
