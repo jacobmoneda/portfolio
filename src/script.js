@@ -28,7 +28,12 @@
     const themeStorageKey = "portfolio-theme";
     let theme = "dark";
     try {
-      if (localStorage.getItem(themeStorageKey) === "light") theme = "light";
+      const savedTheme = localStorage.getItem(themeStorageKey);
+      if (savedTheme === "light" || savedTheme === "dark") {
+        theme = savedTheme;
+      } else if (window.matchMedia("(prefers-color-scheme: light)").matches) {
+        theme = "light";
+      }
     } catch {}
     document.documentElement.dataset.theme = theme;
 
@@ -50,6 +55,7 @@
     const applyTheme = (nextTheme, persist = false) => {
       theme = nextTheme;
       document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f5f2e9" : "#171816");
       themeToggle.setAttribute("aria-pressed", String(theme === "light"));
       themeToggle.title = `Switch to ${theme === "light" ? "dark" : "light"} mode`;
       themeIcon.textContent = theme === "light" ? "☾" : "☼";
